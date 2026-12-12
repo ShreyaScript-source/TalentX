@@ -1,0 +1,16 @@
+Name: Ananya Sharma
+Role: Data Analyst
+
+Skills:
+Python
+SQL
+Excel
+Machine Learning
+Forecasting
+HTML
+React
+
+Experience:
+Worked on a retail sales forecasting project.
+Created dashboards using Python and Excel.
+Developed a machine learning project.
